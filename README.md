@@ -1,90 +1,74 @@
 <p align="center">
-  <img src="images/logo.png" alt="DW FAST" width="160">
+  <img src="images/logo.png" alt="DW FAST" width="140">
 </p>
 
 <h1 align="center">DW FAST</h1>
 
 <p align="center">
-  <b>Sort a folder of photos at speed.</b><br>
-  Look, tag, keep or bin, crop, rename, export. Keyboard first, and it stays out
-  of the way while you work.
+  <b>A fast, clean, NO-database Windows image viewer — FastStone-style.</b><br>
+  Point it at any folder, browse instantly, view pixel-sharp fullscreen, crop, resize, rename, and close with zero junk left behind.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/price-free%20%C2%B7%20donationware-2ea44f" alt="Free and donationware">
-  <img src="https://img.shields.io/badge/version-1.0-8a8f98" alt="Version 1.0">
+  <a href="https://github.com/davew41-beep/dw-fast/releases/latest"><img src="https://img.shields.io/badge/Download-v1.0%20(Windows%20x64)-FF7A35?style=for-the-badge" alt="Download v1.0"></a>
+  <a href="https://account.venmo.com/u/Davew41"><img src="https://img.shields.io/badge/Donate-Venmo%20%40Davew41-3D95CE?style=for-the-badge&logo=venmo&logoColor=white" alt="Donate on Venmo"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 and 11">
 </p>
 
----
+> **No database files. No catalog importing. No ads. No subscriptions. No internet required.**  
+> Just open a folder and view your photos at full speed.
 
-## What it does
-
-A photo culling bench. Point it at a folder, then work through the shots.
-
-- **Folder tree** on the left, so a whole card is reachable without leaving the
-  program.
-- **PREVIOUS and NEXT**, and a fullscreen view, to walk a set quickly.
-- **Delete to the Recycle Bin**, with **Undo** — nothing is destroyed on the spot.
-- **Crop**, **Rename** (one photo or a whole batch), and **Resize**.
-- **Tag riders**, to mark the keepers while you go.
-- **Export** with a target list, when the picks are done.
-- **Sort** tab, for putting a folder in order.
-- **Info** panel with the image details.
-- **RAW files are read too**, with the decoder built into the program.
-
-The fullscreen view is sharp on high-DPI screens: the picture is decoded once at
-the real pixel size, so 100 % is pixel for pixel, not a stretched bitmap.
+![DW FAST — Main Folder Browser](images/dw_fast_main.png)
 
 ---
 
-## Nothing is left behind
+## What DW FAST Actually Does
 
-Thumbnails and previews go to a temp folder under
-`%LOCALAPPDATA%\DW\DwFast\DW_Temp`, and it is cleared when the program closes —
-even after a crash. No local server, no downloads, no internet.
+Built as a lightweight, no-bloat alternative to FastStone Image Viewer:
 
-A portable copy runs from any folder or USB stick: keep the whole folder together
-and start it from there.
-
----
-
-## Download
-
-Go to [Releases](../../releases/latest) and take **`DW_FAST_Setup.zip`**.
-
-1. Unzip it.
-2. Run the setup inside.
-3. Choose the folder with your photos.
-
-**A note about the blue box.** Windows may say "Windows protected your PC",
-because the setup is not signed with a paid certificate. Click **More info**, then
-**Run anyway**.
+- **Instant Folder Browsing (No Database):** Navigate straight from the left folder tree or drag any folder onto the window — no importing, no `.db` catalog files cluttering your photo folders.
+- **Fast Thumbnail Grid:** Adjustable thumbnail sizes, smooth scrolling, and right-click menu (`Open`, `Fullscreen`, `Delete to Recycle Bin`, `New Subfolder`, `Up One Level`, `Open in Explorer`).
+- **Sharp High-DPI Fullscreen Viewer (`F11`):** Decodes images once at real physical screen pixels (`100%` zoom is true 1:1 pixel-for-pixel, never blurry or stretched).
+- **Built-in RAW Decoding:** Opens camera RAW files directly using bundled `Sdcb.LibRaw` — no extra codecs needed.
+- **Quick Editing Right From the Toolbar:**
+  - **Crop (`C`)** — crop selected photo without opening a heavy editor.
+  - **Resize** — resize to JPEG, PNG, or original format.
+  - **Rename** — single or batch rename.
+  - **Delete (`Del`) & Undo** — sends safely to the Windows Recycle Bin with Undo.
+- **Image Information Panel (`Info`):** Quick toggleable sidebar showing image details.
+- **Optional Extras:** Quick **Tag riders** and **Export** dialogs built right into the toolbar when you want them.
 
 ---
 
-## What you need
+## Zero Temp Files Left Behind
 
-- Windows 10 or 11, 64-bit.
-- A folder of photos. That is all.
-
----
-
-## Free, and donationware
-
-The program is free. No trial, no key, no countdown. If it earns its place on your
-desk, you can send a little.
-
-Venmo: [@Davew41](https://account.venmo.com/u/Davew41)
+Thumbnails and previews live strictly in `%LOCALAPPDATA%\DW\DwFast\DW_Temp` and are **automatically deleted when DW FAST closes** — including after a crash or forced exit.
 
 ---
 
-## Support
+## Download (Windows 10 / 11 x64)
 
-[dwhitepix.com](https://dwhitepix.com)
+Head to **[Releases](../../releases/latest)** and download **`DW_FAST_Setup.zip`**:
+1. Unzip the download.
+2. Run **`DW_FAST_Setup.exe`** to install (a portable single-file copy is also included for USB/no-install use).
+3. Point it at any folder of photos — you're ready.
+
+> *Windows SmartScreen note:* Because the installer isn't signed with a paid certificate, Windows may show *"Windows protected your PC."* Click **More info → Run anyway**.  
+> *Binary release only — no source code is hosted in this repository.*
 
 ---
 
-<p align="center">
-  <b>BY W3VAD &amp; KC6MFX</b>
-</p>
+## Free Donationware
+
+DW FAST is completely free — no trials, no keys, no ads, no nags. If it saves you time or replaces a bloated viewer on your PC, consider a tip:
+
+- **Venmo:** [@Davew41](https://account.venmo.com/u/Davew41)
+
+---
+
+## Author & Support
+
+- **Dave White · W3VAD** — `davew41@gmail.com` · [Facebook](https://www.facebook.com/davewhite1967)
+- **Web:** [dwhitepix.com](https://dwhitepix.com)
+
+*Copyright © 2026 Dave White (W3VAD). All rights reserved.*
