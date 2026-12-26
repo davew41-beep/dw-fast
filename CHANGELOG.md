@@ -1,18 +1,11 @@
-# Changelog
+# Changelog — DW FAST
 
-## 1.0 — 11 December 2026
-
-First public release.
-
-- Folder tree, choose folder, and a viewer pane with PREVIOUS and NEXT.
-- Fullscreen view, decoded once at the real pixel size, so it is sharp on a
-  high-DPI screen and pixel for pixel at 100 %.
-- Delete to the Recycle Bin, with Undo.
-- Crop, rename (single or batch), and resize.
-- Tag riders, to mark the picks while you go.
-- Export with a target list, and a Sort tab for putting a folder in order.
-- Info panel with the image details.
-- RAW decoding built in.
-- Thumbnails and previews live in `%LOCALAPPDATA%\DW\DwFast\DW_Temp` and are
-  cleared when the program closes.
-- No internet, no local server, no downloads.
+## v1.0 (2026-12-11)
+- Clean, lightweight **NO-database** FastStone-style Windows image viewer.
+- Instant left-hand **Folder Tree** + drag-and-drop folder browsing + adjustable thumbnail grid.
+- **Sharp High-DPI Fullscreen Viewer** (`F11`): decodes once at physical screen pixels for crisp fit-to-screen and true 1:1 `100%` zoom.
+- Built-in **RAW decoding** (`Sdcb.LibRaw` bundled inside the single executable).
+- Built-in **Crop**, **Resize**, **Batch Rename**, **Delete to Recycle Bin** with **Undo**, and **Image Information** sidebar.
+- Automatic **temp file cleanup on exit** (and crash fallback) under `%LOCALAPPDATA%\DW\DwFast\DW_Temp`.
+- Self-contained Windows x64 single-file executable + Inno Setup installer.
+- Documentation corrected (2026-12-26) to accurately reflect DW FAST features with a real live screenshot.
